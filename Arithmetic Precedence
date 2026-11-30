@@ -1,0 +1,7 @@
+Rank            Operator	        Description	                                                                Associativity
+-----------------------------------------------------------------------------------------------------------------------------
+1	            ()	                Parentheses (grouping)	                                                    Left-to-right
+2	            **	                Exponentiation	                                                            Right-to-left
+3	            +x, -x	            Unary plus and minus (positive/negative sign)	                            Right-to-left
+4	            *, /, //, %, @	    Multiplication, division, floor division, modulus, matrix multiplication	Left-to-right
+5	            +, -	            Addition and subtraction	                                                Left-to-right
